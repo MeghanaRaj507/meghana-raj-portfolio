@@ -1,0 +1,560 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-width: 320px;
+}
+
+.app {
+    min-height: 100vh;
+    background-color: black;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    color: azure;
+    align-items: center;
+    padding: 15px;
+}
+
+.logo {
+    color: cornflowerblue;
+    font-weight: bold;
+    font-size: 35px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 20px;
+    color: aqua;
+    transition: color 0.5s ease;
+}
+
+.nav-links a:hover {
+    color: crimson;
+}
+
+.theme-toggle {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 22px;
+}
+
+.hero-section {
+    background: linear-gradient(
+        90deg,
+        rgba(2, 0, 36, 1) 0%,
+        rgba(9, 9, 121, 1) 34%,
+        rgba(255, 0, 51, 1) 100%
+    );
+    padding: 150px 30px;
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.hero-title {
+    animation: fadeInUp 0.8s ease;
+    color: aqua;
+}
+
+.tagline {
+    animation: fadeInUp 1s ease;
+    color: azure;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.hero-buttons {
+    animation: fadeInUp 1.2s ease;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.btn {
+    border: 2px solid transparent;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background: rgb(0, 200, 255);
+    color: rgb(4, 4, 53);
+}
+
+.btn-primary:hover {
+    background: transparent;
+    border: 1px solid rgb(0, 200, 255);
+    color: azure;
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 1px solid rgb(0, 200, 255);
+    color: azure;
+}
+
+.btn-secondary:hover {
+    background: rgb(0, 200, 255);
+    color: rgb(4, 4, 53);
+}
+
+section {
+    padding: 80px;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.about-section {
+    background-color: black;
+    align-items: center;
+    text-align: center;
+    padding: 80px 25px;
+}
+
+.about-section h2 {
+    color: white;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+.about-content {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 40px;
+}
+
+.profile-figure img {
+    height: 200px;
+    width: 250px;
+    object-fit: cover;
+}
+
+.profile-placeholder {
+    height: 200px;
+    width: 250px;
+    margin: auto;
+    display: grid;
+    place-items: center;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #0b173d, #00c8ff);
+    color: white;
+    font-size: 55px;
+    font-weight: bold;
+}
+
+.about-text {
+    color: rgb(233, 179, 179);
+    font-size: 25px;
+}
+
+figcaption {
+    color: rgb(236, 181, 181);
+    margin-top: 8px;
+}
+
+.skills-section {
+    background: black;
+    color: aqua;
+    text-align: center;
+}
+
+.skills-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+    padding-bottom: 20px;
+}
+
+.skill-item {
+    border: 2px solid white;
+    border-radius: 3px;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.skills-section h2 {
+    font-size: 25px;
+    padding: 25px;
+}
+
+.project-section {
+    background: black;
+}
+
+.project-grid {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    text-align: center;
+    padding: 30px;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.project-section h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-top: 50px;
+    color: darkblue;
+}
+
+.project-card {
+    border: 2px solid darkblue;
+    background-color: darkblue;
+    border-radius: 20px;
+    padding: 20px;
+    width: min(400px, 100%);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    background-color: transparent;
+}
+
+.project-card img {
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.project-card h3 {
+    color: rgb(241, 114, 9);
+    margin-top: 12px;
+}
+
+.project-card p {
+    color: bisque;
+    margin: 8px 0;
+}
+
+.project-tags {
+    color: chocolate;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.tag {
+    padding: 3px 7px;
+}
+
+.button {
+    color: rgb(42, 7, 33);
+    text-decoration: none;
+    border: 2px solid darkred;
+    padding: 8px;
+    border-radius: 8px;
+    background-color: rgb(9, 229, 177);
+    display: inline-block;
+    margin: 4px;
+}
+
+.contact-section {
+    background: url("./photo-1478760329108-5c3ed9d495a0.avif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: aqua;
+    display: block;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 300px;
+    max-width: 100%;
+    padding: 14px;
+    border: 2px solid black;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: aqua;
+}
+
+#contact-form {
+    max-width: 600px;
+    margin: auto;
+}
+
+#submit {
+    padding: 10px;
+    border-radius: 8px;
+    background-color: aqua;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#submit:hover {
+    background-color: transparent;
+    border: 2px solid aqua;
+    color: white;
+}
+
+.form-group input:hover,
+.form-group textarea:hover {
+    border-color: aqua;
+}
+
+.contact-section h2 {
+    color: white;
+    font-size: 30px;
+}
+
+footer {
+    text-align: center;
+    background-color: black;
+    padding: 60px;
+}
+
+footer p {
+    color: white;
+    font-size: 20px;
+}
+
+#footer {
+    margin-top: 15px;
+}
+
+#footer a {
+    text-decoration: none;
+    color: cornflowerblue;
+    padding: 10px;
+    border: 1px solid cornflowerblue;
+    border-radius: 9px;
+    display: inline-block;
+    margin: 4px;
+}
+
+/* Light mode */
+.app.light-theme {
+    background-color: whitesmoke;
+    color: rgb(23, 38, 67);
+}
+
+.app.light-theme .navbar {
+    background-color: azure;
+    color: rgb(23, 38, 67);
+}
+
+.app.light-theme .logo {
+    color: rgb(4, 92, 92);
+}
+
+.app.light-theme .nav-links a {
+    color: rgb(4, 92, 92);
+}
+
+.app.light-theme .nav-links a:hover {
+    color: red;
+}
+
+.app.light-theme .hero-section {
+    background: linear-gradient(
+        90deg,
+        rgb(191, 239, 246) 0%,
+        rgb(195, 237, 245) 34%,
+        rgb(198, 235, 249) 100%
+    );
+}
+
+.app.light-theme .hero-title,
+.app.light-theme .tagline {
+    color: rgb(4, 92, 92);
+}
+
+.app.light-theme .btn-primary {
+    background-color: rgb(54, 211, 250);
+    color: rgb(232, 232, 255);
+}
+
+.app.light-theme .btn-secondary {
+    background-color: transparent;
+    border-color: rgb(54, 211, 250);
+    color: rgb(54, 211, 250);
+}
+
+.app.light-theme .about-section {
+    background-color: azure;
+}
+
+.app.light-theme .about-section h2,
+.app.light-theme .about-text,
+.app.light-theme figcaption {
+    color: rgb(4, 92, 92);
+}
+
+.app.light-theme .skills-section {
+    background-color: rgb(238, 228, 228);
+    color: rgb(4, 92, 92);
+}
+
+.app.light-theme .skill-item {
+    background-color: aliceblue;
+    border-color: rgb(54, 211, 250);
+    color: rgb(54, 211, 250);
+}
+
+.app.light-theme .project-section,
+.app.light-theme .project-grid {
+    background-color: azure;
+}
+
+.app.light-theme .project-section h2 {
+    color: rgb(4, 92, 92);
+}
+
+.app.light-theme .project-card {
+    background-color: azure;
+    border-color: rgb(65, 135, 135);
+}
+
+.app.light-theme .project-card:hover {
+    background-color: rgb(214, 241, 241);
+    border-color: rgb(154, 246, 246);
+}
+
+.app.light-theme .project-card h3 {
+    color: darkorange;
+}
+
+.app.light-theme .project-card p {
+    color: grey;
+}
+
+.app.light-theme .project-tags {
+    color: darkred;
+}
+
+.app.light-theme .contact-section {
+    background: linear-gradient(
+        90deg,
+        rgb(191, 239, 246) 0%,
+        rgb(195, 237, 245) 34%,
+        rgb(198, 235, 249) 100%
+    );
+}
+
+.app.light-theme .form-group label {
+    color: darkcyan;
+}
+
+.app.light-theme .form-group input,
+.app.light-theme .form-group textarea {
+    background-color: azure;
+    color: darkcyan;
+    border-color: beige;
+}
+
+.app.light-theme .contact-section h2 {
+    color: darkcyan;
+}
+
+.app.light-theme footer {
+    background-color: azure;
+}
+
+.app.light-theme footer p {
+    color: darkcyan;
+}
+
+.app.light-theme #footer a {
+    color: darkcyan;
+    border-color: darkcyan;
+}
+
+@media (max-width: 800px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-section {
+        padding: 100px 20px;
+    }
+
+    .hero-section h1 {
+        font-size: clamp(40px, 9vw, 60px);
+    }
+
+    .about-content {
+        flex-direction: column;
+    }
+
+    section {
+        padding: 60px 20px;
+    }
+
+    .project-grid {
+        padding: 20px 0;
+    }
+
+    .contact-section {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}

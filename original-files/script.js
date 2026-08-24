@@ -1,0 +1,1 @@
+Original JavaScript supplied in the prompt.
